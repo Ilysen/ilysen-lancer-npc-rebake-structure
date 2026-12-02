@@ -23,12 +23,12 @@ Default configuration should work out of the box unless you need to tune it for 
 * [Lancer QoL](https://foundryvtt.com/packages/csm-lancer-qol): ***Mostly compatible, with caveats.*** This module doesn't play nicely with Lancer QoL's wreck automation and you may run into issues if you leave it on. Everything else works fine.
 
 ## Attributions
-TODO
+[#1](Russian translation) was graciously provided by Rey-Lang from Pilot NET, with approval from Kai. Thank you very much!
 
 ## Changelog
 ### TODO (v0.1.3)
-* Fixed the Legendary workaround silently failing when the CRB version of Legendary wasn't loaded. It now throws an error message as intended.
-* TODO
+* Fixed the Legendary workaround simply failing when the CRB version of Legendary wasn't loaded. It now throws an error message as intended.
+* [#1](Russian translation) by Rey-Lang
 
 ### 26 May, 2026 (v0.1.2.3)
 * Marked as compatible with Foundry v13. No code changes were required.

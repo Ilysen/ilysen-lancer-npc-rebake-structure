@@ -84,8 +84,8 @@ Hooks.once("ready", async function () {
 	try {
 		debugLog("Searching for the vanilla Legendary trait to facilitate workarounds…");
 		pack = game.packs.get("world.npc-items");
-		docs = await pack.getDocuments();
-		legendary = docs.find(x => x.system.lid == "npcf_legendary_ultra");
+		docs = await pack?.getDocuments();
+		legendary = docs?.find(x => x.system.lid == "npcf_legendary_ultra");
 		if (!legendary) {
 			throw new Error(getTranslation("errors.no_crb_legendary_loaded"));
 		}
